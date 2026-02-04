@@ -5,13 +5,13 @@
 }
 
 :root {
-    --cor-primaria: #ff0077;
+    --cor-primaria: #fc79b6;
     --cor-secundaria: #ff609f;
     --neutro: #F9F9F9;
     --preto: #131730;
     --fonte-titulo: "Krona One", sans-serif;
     --fonte-texto: 'Numans', sans-serif;
-    --degrade-azul: linear-gradient(180deg, #a00038 0%, #fc3b8c 100%);
+    --degrade-azul: linear-gradient(180deg, #8d2c4e 0%, #e790b5 100%);
 }
 
 body {

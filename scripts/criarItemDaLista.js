@@ -1,8 +1,8 @@
 const inputItem = document.getElementById("input-item")
+let contador = 0;
 
-
-function criarItemDaLista() {
-    evento.preventDefault();
+export function criarItemDaLista() {
+   
     if (inputItem.value === "") {
         alert("Por favor, insira um item válido, burro do cacete.") 
         return
@@ -55,7 +55,5 @@ inputCheckbox.addEventListener("click", function() {
     itemData.classList.add("texto-data")
     itemLista.appendChild(itemData);
 
-    // ADICIONANDO ITEM NA LISTA (com hora e data)
-    listaDeCompras.appendChild(itemLista);
-
+    return itemLista
 }
